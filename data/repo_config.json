@@ -1,0 +1,21 @@
+{
+  "repo_key": "wellness",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-emotional-wellness-pettech",
+  "repo_url": "https://github.com/RosenFFF/awesome-emotional-wellness-pettech",
+  "pages_url": "https://rosenfff.github.io/awesome-emotional-wellness-pettech/",
+  "title": "Awesome Emotional Wellness, Sleep/Mindfulness Apps & PetTech Monetization",
+  "subtitle": "高毛利情绪价值与宠物经济 AI 全景库：冥想呼吸/睡眠健康/CBT 情绪日记微应用、AI 陪伴与语音交互、海外天文历法/性格测评工具、宠物健康 AI 与宠物定制肖像 POD 跨境变现",
+  "github_description": "情绪疗愈、心理健康微应用与宠物经济 AI 变现全景知识库：开源冥想/呼吸/习惯追踪/情绪日记 App、CBT 心理支持研究、高留存语音陪伴架构、天文星历算法库、宠物识别与宠物定制 POD 跨境电商工作流（含可视化门户与定时更新）",
+  "topics": [
+    "mental-health",
+    "wellness",
+    "mindfulness",
+    "pettech",
+    "habit-tracker",
+    "print-on-demand",
+    "consumer-ai",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    W[\"01 冥想睡眠与习惯微应用<br>呼吸计时 / 白噪音 / 情绪日记\"] --> C[\"02 情绪陪伴与性格洞察<br>温暖语音陪伴 / 测评与历法算法\"] --> P[\"03 宠物智能与定制周边<br>宠物品种行为 AI / 宠物肖像 POD\"] --> G[\"04 订阅增长与高 ROAS 变现<br>TikTok 视觉获客 / Paywall 转化\"]"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Mood, Habit & Wellness Open Source Apps",
+    "query": "mood tracker open source OR habit tracker meditation flutter react native stars:>100 pushed:>2025-01-01",
+    "target_category": "mood-journaling-habit-trackers"
+  },
+  {
+    "label": "AI Companion & ESP32 Voice Hardware",
+    "query": "esp32 ai voice companion OR xiaozhi esp32 stars:>150 pushed:>2025-06-01",
+    "target_category": "empathetic-companion-hardware-ai"
+  },
+  {
+    "label": "Mental Health & Empathy LLMs",
+    "query": "mental health llm benchmark OR empathetic dialogue ai stars:>50 pushed:>2025-01-01",
+    "target_category": "cbt-mental-health-ai-research"
+  }
+]

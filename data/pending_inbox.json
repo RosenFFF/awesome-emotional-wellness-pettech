@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:52:45Z",
+  "reserved_slots": [
+    {
+      "slot_id": "WEL-01",
+      "category": "mobile-subscription-paywalls",
+      "topic": "欧美健康与情绪类 App 高转化 Onboarding 问卷与软硬付费墙拆解库",
+      "status": "待补充",
+      "notes": "研究头部订阅制消费级 App 首日免费试用转化率设计"
+    },
+    {
+      "slot_id": "WEL-02",
+      "category": "wellness-safety-ethics",
+      "topic": "心理健康类 AI 应用危机干预热线自动转接与非医疗免责合规模板",
+      "status": "待补充",
+      "notes": "确保符合 App Store / Google Play 医疗健康审核红线"
+    }
+  ],
+  "auto_discovered": []
+}
